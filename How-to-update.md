@@ -1,0 +1,2 @@
+# The update process
+To update the widget you must first [uninstall](https://github.com/rvalitov/widgetkit-grid-stack-ex/wiki/How-to-uninstall) the current version of the widget you have installed. After that you should follow the regular [installation instructions](https://github.com/rvalitov/widgetkit-grid-stack-ex/wiki/How-to-install). Updating the widget preserves all your data, it's a safe operation. 
