@@ -22,6 +22,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
+* [**Do it first!** Widget validation checks](https://github.com/rvalitov/widgetkit-grid-stack-ex/wiki/Widget-Validation-Checks)
 * [Translation issues](https://github.com/rvalitov/widgetkit-grid-stack-ex/wiki/Translation-issues)
 * [Prerelease versions](https://github.com/rvalitov/widgetkit-grid-stack-ex/wiki/Prerelease-versions)
 
